@@ -1,0 +1,3 @@
+Halo, ini baris pertama.
+Ini baris kedua.
+Dan ini baris ketiga.
